@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>無相之器：東亞佛教的信仰與工藝宇宙</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <h1>無相之器：東亞佛教的信仰與工藝宇宙</h1>
+
+        <!-- LEVEL SELECTION SCREEN -->
+
+        <section id="level-screen">
+
+            <h2>展覽介紹</h2>
+
+            <p>大多數人對佛教的印象多為佛像崇拜或經文吟唱，然而歷史上其實有更多佛教不同的表達媒介與概念意義，從政治力量的展現、神話故事的紀錄、社會團體的單位，再到祈禱、祭拜訴諸對象，皆展現出佛教發展、表達與藝術之間的密不可分。</p>
+            <p>本次展覽透過四件文物：百萬塔、刺繡圖、石雕造像碑、舍利宮，呈現佛教在不同時代與媒介下的多元樣貌。</p>
+
+            <p>在觀賞展覽之餘，拼圖遊戲可以讓您細緻觀察作品細節，了解每件作品的歷史背景與文化意義。</p>
+
+            <div id="level-list" class="level-list"></div>
+
+        </section>
+
+
+        <!-- GAME SCREEN -->
+
+        <section id="game-screen" class="hidden">
+
+            <div class="game-header">
+
+                <button id="back-button">← 回到關卡選擇</button>
+
+                <h2 id="level-title">東魏《李贊邑等邑義五百餘人造像碑》</h2>
+
+            </div>
+
+            <p>點擊拼圖以移動它。</p>
+
+            <div class="game-info">
+
+                <span>
+                    移動次數: <strong id="move-count">0</strong>
+                </span>
+
+            </div>
+
+            <div id="puzzle-board" class="puzzle-board"></div>
+
+            <div class="game-controls">
+
+                <button id="restart-button">重新開始</button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- COMPLETION POPUP -->
+
+    <div id="completion-modal" class="modal hidden">
+
+        <div class="modal-content">
+
+            <h2>恭喜你！</h2>
+
+            <p>
+                你用
+                <strong id="final-moves">0</strong> 步完成了拼圖！
+            </p>
+
+            <!-- Completed picture -->
+
+            <img
+                id="completed-image"
+                class="completed-image"
+                src=""
+                alt="Completed puzzle"
+            >
+
+            <!-- Image source information -->
+
+            <p id="image-source" class="image-source"></p>
+
+            <!-- Information about the picture -->
+
+            <div class="image-description">
+
+                <h3 id="image-title"></h3>
+
+                <p id="image-text"></p>
+
+            </div>
+
+            <!-- Buttons -->
+
+            <div class="modal-buttons">
+
+                <button id="replay-button">再玩一次</button>
+
+                <button id="modal-back-button">選擇其他關卡</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="js/puzzle.js"></script>
+
+</body>
+</html>
