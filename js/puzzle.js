@@ -55,15 +55,15 @@ const levels = [
     },
 
     {
-    name: "《聖德大王神鐘》",
-    image: "images/level8.jpg",
-    rows: 3,
-    cols: 3,
-    shuffleMoves: 30,
+        name: "《聖德大王神鐘》",
+        image: "images/level8.jpg",
+        rows: 3,
+        cols: 3,
+        shuffleMoves: 30,
 
-    title: "《聖德大王神鐘》",
-    description: "《聖德大王神鐘》是韓國國寶第29號，鑄造於西元771年，現收藏於韓國國立中央博物館。鐘身上刻有《聖德大王神鐘銘》，記錄了當時的歷史背景、鑄造目的及相關人物。鐘銘中提到，當時新羅王朝面臨內憂外患，為了祈求國泰民安、風調雨順，特別鑄造此鐘以供奉於寺廟。鐘的形制與裝飾融合了佛教藝術與新羅文化特色，展現出高度的工藝水平。",
-    source: "聖德大王神鐘。慶州國立博物館。https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1113700290000&pageNo=1_2_1_0&sngl=Y"
+        title: "《聖德大王神鐘》",
+        description: "《聖德大王神鐘》是韓國國寶第29號，鑄造於西元771年，現收藏於韓國國立中央博物館。鐘身上刻有《聖德大王神鐘銘》，記錄了當時的歷史背景、鑄造目的及相關人物。鐘銘中提到，當時新羅王朝面臨內憂外患，為了祈求國泰民安、風調雨順，特別鑄造此鐘以供奉於寺廟。鐘的形制與裝飾融合了佛教藝術與新羅文化特色，展現出高度的工藝水平。",
+        source: "聖德大王神鐘。慶州國立博物館。https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1113700290000&pageNo=1_2_1_0&sngl=Y"
     },
 
     {
