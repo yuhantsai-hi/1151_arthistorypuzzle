@@ -19,14 +19,14 @@ const levels = [
     },
 
     {
-        name: "《釋迦牟尼靈鷲山說法圖》全圖",
+        name: "《涼州瑞像圖》全圖",
         image: "images/level2.jpg",
         rows: 3,
         cols: 3,
         shuffleMoves: 30,
 
-        title:"《釋迦牟尼靈鷲山說法圖》全圖",
-        description: "《釋迦牟尼靈鷲山說法圖》約製作於唐代八世紀，出土於敦煌莫高窟第十七窟（藏經洞），現收藏於大英博物館。整幅刺繡採直幅構圖，依照畫面內容大致可分為三個部分，由上至下分別為華蓋與飛天、佛陀及其脅侍，以及供養人像與題記。整體以中央佛像為構圖中軸，兩側人物相互呼應，透過人物比例、位置及姿態的差異，呈現佛教圖像中的主從關係。",
+        title:"《涼州瑞像圖》全圖",
+        description: "《涼州瑞像圖》約製作於唐代八世紀，出土於敦煌莫高窟第十七窟（藏經洞），現收藏於大英博物館。整幅刺繡採直幅構圖，依照畫面內容大致可分為三個部分，由上至下分別為華蓋與飛天、佛陀及其脅侍，以及供養人像與題記。整體以中央佛像為構圖中軸，兩側人物相互呼應，透過人物比例、位置及姿態的差異，呈現佛教圖像中的主從關係。",
         source: "Shakyamuni Preaching on the Vulture Peak, Silk Embroidery on Hemp Cloth, The British Museum. https://www.britishmuseum.org/collection/object/A_MAS-0-1129"
     },
 
@@ -55,15 +55,15 @@ const levels = [
     },
 
     {
-        name: "《聖德大王神鐘》",
-        image: "images/level8.jpg",
-        rows: 3,
-        cols: 3,
-        shuffleMoves: 30,
-    
-        title: "《聖德大王神鐘》",
-        description: "《聖德大王神鐘》是韓國國寶第29號，鑄造於西元771年，現收藏於韓國國立中央博物館。鐘身上刻有《聖德大王神鐘銘》，記錄了當時的歷史背景、鑄造目的及相關人物。鐘銘中提到，當時新羅王朝面臨內憂外患，為了祈求國泰民安、風調雨順，特別鑄造此鐘以供奉於寺廟。鐘的形制與裝飾融合了佛教藝術與新羅文化特色，展現出高度的工藝水平。",
-        source: "聖德大王神鐘。慶州國立博物館。https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1113700290000&pageNo=1_2_1_0&sngl=Y"
+    name: "《聖德大王神鐘》",
+    image: "images/level8.jpg",
+    rows: 3,
+    cols: 3,
+    shuffleMoves: 30,
+
+    title: "《聖德大王神鐘》",
+    description: "《聖德大王神鐘》是韓國國寶第29號，鑄造於西元771年，現收藏於韓國國立中央博物館。鐘身上刻有《聖德大王神鐘銘》，記錄了當時的歷史背景、鑄造目的及相關人物。鐘銘中提到，當時新羅王朝面臨內憂外患，為了祈求國泰民安、風調雨順，特別鑄造此鐘以供奉於寺廟。鐘的形制與裝飾融合了佛教藝術與新羅文化特色，展現出高度的工藝水平。",
+    source: "聖德大王神鐘。慶州國立博物館。https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1113700290000&pageNo=1_2_1_0&sngl=Y"
     },
 
     {
@@ -97,7 +97,7 @@ const levels = [
         cols: 3,
         shuffleMoves: 30,
 
-        title:"《釋迦牟尼靈鷲山說法圖》局部",
+        title:"《涼州瑞像圖》局部",
         description:"畫面中段由五尊人物構成，是整件作品的主要部分。佛陀兩側分別為觀世音菩薩與大勢至菩薩，兩者皆立於蓮花座上，身體略微轉向中央，頭戴寶冠，身上配有瓔珞、項飾及披帛。相較於佛陀較為簡潔的袈裟，菩薩的服飾具有較多色彩及裝飾變化，身體姿態也較為柔和。在材質與製作技術方面，此作品以麻布作為襯底，並於絲織物上使用不同色彩的絲線進行密集刺繡，透過繡線的排列方向、色彩變化及線條的疏密，表現人物的面部輪廓、衣褶及裝飾細節，使刺繡呈現近似繪畫的視覺效果。",
         source: "Shakyamuni Preaching on the Vulture Peak, Silk Embroidery on Hemp Cloth, The British Museum. https://www.britishmuseum.org/collection/object/A_MAS-0-1129"
     }
