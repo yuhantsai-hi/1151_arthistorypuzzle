@@ -91,7 +91,7 @@ const levels = [
     },
 
     {
-        name: "《釋迦牟尼靈鷲山說法圖》局部",
+        name: "《涼州瑞像圖》局部",
         image: "images/level7.jpg",
         rows: 3,
         cols: 3,
